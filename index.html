@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bee Royal - Accessoires de Mode</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="#home" class="brand-link">
+                    <img src="logo.jpeg" alt="Bee Royal" class="brand-logo">
+                    <div class="brand-text">
+                        <h1>Bee Royal</h1>
+                        <span class="tagline">La royaute en douceur</span>
+                    </div>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#products">Produits</a></li>
+                <li><a href="#about">A propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="cart-btn" onclick="toggleCart()">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <button class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="logo.jpeg" alt="Bee Royal logo" class="hero-logo">
+            <h2>Decouvrez l'Elegance</h2>
+            <p>Des accessoires raffines pour sublimer votre style</p>
+            <a href="#products" class="btn-primary">Decouvrir la Collection</a>
+        </div>
+    </section>
+
+    <!-- Promotional Banner -->
+    <section class="promo-banner">
+        <div class="promo-content">
+            <p class="promo-slogan">Une touche girly pensee pour celles qui aime la douceur et l'authenticite</p>
+            <p class="promo-subtitle">Et oui!! ce que vous cherchez, on l'a deja trouve pour vous</p>
+        </div>
+        <div class="promo-decoration">
+            <i class="fas fa-heart"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-heart"></i>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2 class="section-title">Nos Categories</h2>
+        <div class="category-grid">
+            <div class="category-card" onclick="filterProducts('sac')">
+                <i class="fas fa-shopping-bag"></i>
+                <h3>Sacs a Main</h3>
+            </div>
+            <div class="category-card" onclick="filterProducts('lipgloss')">
+                <i class="fas fa-lips"></i>
+                <h3>Lip Gloss</h3>
+            </div>
+            <div class="category-card" onclick="filterProducts('scrunchie')">
+                <i class="fas fa-bandana"></i>
+                <h3>Scrunchies</h3>
+            </div>
+            <div class="category-card" onclick="filterProducts('parfum')">
+                <i class="fas fa-spray-can"></i>
+                <h3>Parfums</h3>
+            </div>
+            <div class="category-card" onclick="filterProducts('bijoux')">
+                <i class="fas fa-gem"></i>
+                <h3>Bijoux</h3>
+            </div>
+            <div class="category-card" onclick="filterProducts('vetements')">
+                <i class="fas fa-tshirt"></i>
+                <h3>Vetements</h3>
+            </div>
+            <div class="category-card" onclick="filterProducts('package')">
+                <i class="fas fa-gift"></i>
+                <h3>Packages</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <h2 class="section-title">Notre Collection</h2>
+        
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterProducts('all')">Tous</button>
+            <button class="filter-btn" onclick="filterProducts('sac')">Sacs</button>
+            <button class="filter-btn" onclick="filterProducts('lipgloss')">Lip Gloss</button>
+            <button class="filter-btn" onclick="filterProducts('scrunchie')">Scrunchies</button>
+            <button class="filter-btn" onclick="filterProducts('parfum')">Parfums</button>
+            <button class="filter-btn" onclick="filterProducts('bijoux')">Bijoux</button>
+            <button class="filter-btn" onclick="filterProducts('vetements')">Vetements</button>
+            <button class="filter-btn" onclick="filterProducts('package')">Packages</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be generated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2 class="section-title">A Propos de Bee Royal</h2>
+            <p>Bee Royal est une marque d'accessoires de mode dediee aux femmes elegantes et raffinees. Nous selectionnons avec soin chaque produit pour vous offrir le meilleur de la mode.</p>
+            <div class="about-features">
+                <div class="feature">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h4>Livraison Gratuite</h4>
+                    <p>A partir de 5 500 G d'achat</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-undo"></i>
+                    <h4>Retours Gratuits</h4>
+                    <p>Sous 30 jours</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h4>Service Client</h4>
+                    <p>Disponible 7j/7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CEO Section -->
+    <section id="ceo" class="ceo-section">
+        <div class="ceo-card">
+            <img src="pdg.jpeg" alt="JN LOUIS Behanda" class="ceo-photo">
+            <div class="ceo-info">
+                <p class="ceo-label">La PDG de l'entreprise</p>
+                <h2>JN LOUIS Behanda</h2>
+                <p>Fondatrice de Bee Royal, elle porte une vision simple: offrir des packages et accessoires elegants, accessibles et soigneusement selectionnes pour chaque cliente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Contactez-Nous</h2>
+        <div class="contact-container">
+            <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder="Votre email">
+                </div>
+                <div class="form-group">
+                    <textarea id="message" required placeholder="Votre message" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Envoyer</button>
+            </form>
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>contact@beeroyal.com</span>
+                </div>
+                <div class="info-item">
+                    <a href="https://wa.me/50942471650" class="whatsapp-link">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+509 42 47 1650</span>
+                    </a>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Port-au-Prince, Haiti</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="logo.jpeg" alt="Bee Royal" class="footer-brand-logo">
+                <h3>Bee Royal</h3>
+                <p>La royaute en douceur</p>
+            </div>
+            <div class="footer-links">
+                <h4>Liens Rapides</h4>
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#products">Produits</a></li>
+                    <li><a href="#about">A propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Inscrivez-vous pour recevoir nos offres</p>
+                <form onsubmit="subscribeNewsletter(event)">
+                    <input type="email" placeholder="Votre email" required>
+                    <button type="submit">S'inscrire</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Bee Royal. Tous droits reserves.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Mon Panier</h3>
+            <button class="close-cart" onclick="toggleCart()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be generated by JavaScript -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">0 G</span>
+            </div>
+            <button class="btn-primary checkout-btn" onclick="checkout()">Passer la commande</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Produit ajoute au panier!</span>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/50942471650" class="floating-whatsapp" target="_blank" title="Contactez-nous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
